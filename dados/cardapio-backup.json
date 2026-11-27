@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-26T21:50:07.270344+00:00",
+  "atualizado_em": "2026-11-27T21:33:26.464504+00:00",
   "categorias": [
     {
       "id": 1,
@@ -183,6 +183,16 @@
       "nome": "Vinho taça — tinto seco ou suave",
       "descricao": null,
       "preco": 20.0,
+      "imagem_url": null,
+      "disponivel": true,
+      "ordem": 1
+    },
+    {
+      "id": 71,
+      "categoria_id": 10,
+      "nome": "Bolinho de costela — 9 unidades",
+      "descricao": "Recheado com queijo",
+      "preco": 62.9,
       "imagem_url": null,
       "disponivel": true,
       "ordem": 1
