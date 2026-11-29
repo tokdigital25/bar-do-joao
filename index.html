@@ -66,7 +66,7 @@ function displayMenu(cs,ps,backup){
 async function loadBackup(){
   // A cópia do GitHub funciona também para visitantes que nunca abriram o cardápio.
   try{
-    const response=await fetch('./cardapio-reserva.json',{cache:'no-store'});
+    const response=await fetch('./dados/cardapio-backup.json',{cache:'no-store'});
     if(response.ok){const data=await response.json();if(validBackup(data))return data;}
   }catch(e){}
   // Cópia local para o mesmo navegador, útil se o arquivo estático estiver indisponível.
