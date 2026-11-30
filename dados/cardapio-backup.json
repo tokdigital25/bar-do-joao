@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-11-29T20:47:45.425499+00:00",
+  "atualizado_em": "2026-11-30T10:54:30.083441+00:00",
   "categorias": [
     {
       "id": 1,
       "nome": "Chopp",
       "ordem": 1,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/categorias/fadc93fb-bd36-4e52-9468-4a1be7b2e970.jpg",
+      "imagem_url": "imagens/backup/7b536dc3e92799a0218a4f801076639028f4ec59296c3851db03c2fc7441061e.jpg",
       "ativo": true
     },
     {
@@ -33,21 +33,21 @@
       "id": 5,
       "nome": "Sucos",
       "ordem": 5,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/categorias/5256ee7c-ac53-4559-a93c-72826dd0d8e5.jpg",
+      "imagem_url": "imagens/backup/d691955c16166b63dd2efbe42714105bf56b1bc9f66d37a8b8de4c5f7e15526f.jpg",
       "ativo": true
     },
     {
       "id": 6,
       "nome": "Drinks",
       "ordem": 6,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/categorias/b617000b-08ce-4246-a541-f96da57d1c0a.jpg",
+      "imagem_url": "imagens/backup/ea80455e709191c89bb15ef1159983a26d322e2866f1555a00f8d353d85b669f.jpg",
       "ativo": true
     },
     {
       "id": 7,
       "nome": "Caipirinhas",
       "ordem": 7,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/categorias/e7766b9b-0591-455d-9144-66c5651bc589.png",
+      "imagem_url": "imagens/backup/216443ff8c5379d4ba66dab6585811ae3969ab6123f821b6d1131a98ec8aeb4e.png",
       "ativo": true
     },
     {
@@ -68,21 +68,21 @@
       "id": 10,
       "nome": "Porções",
       "ordem": 10,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/categorias/cd68d530-47de-47f1-aa74-0af0be7a802d.png",
+      "imagem_url": "imagens/backup/c4d48f4f8fe919d1409dc5ed5d0b9513540dcc74390081ea7854238f7c3c520a.png",
       "ativo": true
     },
     {
       "id": 12,
       "nome": "Lanche",
       "ordem": 11,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/categorias/adb6d4cb-39e3-4f87-9f97-0c13daa26a87.png",
+      "imagem_url": "imagens/backup/2442fa955b89d4684900166f24d7d09ff89c92e7637b87899fa5b61c019a7ae3.png",
       "ativo": true
     },
     {
       "id": 11,
       "nome": "Sobremesas",
       "ordem": 12,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/categorias/b5b8b7fc-8a01-4e02-835e-506f9f356231.png",
+      "imagem_url": "imagens/backup/9727d594da89458e2e085cde6d62707e9506c8fd313f37edc2f62fab079e7b06.png",
       "ativo": true
     }
   ],
@@ -213,7 +213,7 @@
       "nome": "chopp Berlin 300ml",
       "descricao": "Chopp Berlin 300ml , promoção de terça a sábado das 18:00 às 20:00 de 11,00 por 7,50",
       "preco": 11.0,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/produtos/fdf40991-3a96-4016-a433-5378e6ee27da.png",
+      "imagem_url": "imagens/backup/1830980c300c3cc64b0d6074dffd476cef0dbcf058ae58b406765c2426251dfe.png",
       "disponivel": true,
       "ordem": 1
     },
@@ -223,7 +223,7 @@
       "nome": "Burguer salada",
       "descricao": "",
       "preco": 32.9,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/produtos/beb24240-57eb-4723-a0c5-353dd2a7de92.png",
+      "imagem_url": "imagens/backup/f5e3b5b4dbb7300c6dd0e717d694f843093e9b451651a5123ed65b3f9d671f43.png",
       "disponivel": true,
       "ordem": 1
     },
@@ -303,7 +303,7 @@
       "nome": "Alamos malbec",
       "descricao": "Vinho italiano uva malbec 2025",
       "preco": 145.0,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/produtos/4bada951-f33c-4413-b1ed-f3150853d696.jpg",
+      "imagem_url": "imagens/backup/c6f1cf4dfbd9e0573e3f0bf3d09d02b7cc5c772e7f0d1144dd21c950bbd7dd65.jpg",
       "disponivel": true,
       "ordem": 2
     },
@@ -323,7 +323,7 @@
       "nome": "Grand gâteau",
       "descricao": "Grand gâteau com calda de chocolate, morangos picados e leite condensado",
       "preco": 40.0,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/produtos/16e5e19c-58d7-45a1-884a-ea6bdc63acd4.jpg",
+      "imagem_url": "imagens/backup/c414c52d534a75a4b3f1740793d879975b4c478049ebbf4554a8696796e93707.jpg",
       "disponivel": true,
       "ordem": 2
     },
@@ -333,7 +333,7 @@
       "nome": "Burguer bacon",
       "descricao": "Hambúrguer cara preta de 120g , queijo prato, bacon crocante e fatias e pão de brioche selado na manteiga",
       "preco": 35.9,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/produtos/8e92df1e-cb81-47d6-8cef-a0d2eccb9b7a.png",
+      "imagem_url": "imagens/backup/97b0a7ea6496c486e1996842e8ccbf7cfc3ce8a86d6f54afc83d1c0d938f3438.png",
       "disponivel": true,
       "ordem": 2
     },
@@ -433,7 +433,7 @@
       "nome": "Pudim no copo",
       "descricao": "",
       "preco": 16.5,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/produtos/ed839113-5cfb-4af9-a8ee-24ade9e80725.jpg",
+      "imagem_url": "imagens/backup/af0df3ce33eb4d3a6c6dd25c1dc15e281a23c118008e8427f0f244b47366edc9.jpg",
       "disponivel": true,
       "ordem": 3
     },
@@ -443,7 +443,7 @@
       "nome": "Burguer Pork",
       "descricao": "Hambúrguer cara preta de 120g, pulled pork, queijo prato e pão de brioche selado na manteiga.",
       "preco": 41.9,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/produtos/f23fdaee-8024-499b-a4d2-950e3eb3dd35.png",
+      "imagem_url": "imagens/backup/9cd0d99a7afee1608d1a30f7a2505a65479c47df5e73a8fdee32238c84bafb90.png",
       "disponivel": true,
       "ordem": 3
     },
@@ -453,7 +453,7 @@
       "nome": "Promesa blanc",
       "descricao": "Vinho chileno, uva sauvignon blanc",
       "preco": 70.0,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/produtos/79845b90-f780-447a-aef0-f1bd318b796b.jpg",
+      "imagem_url": "imagens/backup/7d222def976735609e4b3e5ecc112e0c6912ba5f703d1d1de13090204e8997ca.jpg",
       "disponivel": true,
       "ordem": 3
     },
@@ -523,7 +523,7 @@
       "nome": "Soco na costela",
       "descricao": "Delicioso hambúrguer cara preta de 120g com quatro camadas de queijo prato um steak de costela com catupiry e gorgonzola, rúcula num pão de brioche selado na manteiga",
       "preco": 48.9,
-      "imagem_url": "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/produtos/d40a1b53-3d87-46ee-ac57-598c72dd5346.png",
+      "imagem_url": "imagens/backup/477729d7035d7c4a1ef787c40dd5233ab3a91f6aced04c7ccb833477f3ce9e00.png",
       "disponivel": true,
       "ordem": 4
     },
