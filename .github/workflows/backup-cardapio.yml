@@ -21,16 +21,16 @@ jobs:
         env:
           SUPABASE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
         run: |
-          mkdir -p dados
+          mkdir -p dados imagens/backup
 
-          curl --fail-with-body --silent --show-error \
+          curl --fail --silent --show-error \
             --retry 2 \
             --max-time 30 \
             -H "apikey: ${SUPABASE_KEY}" \
             "https://pwynwxegkxksojhhjbmr.supabase.co/rest/v1/categorias?select=id,nome,ordem,imagem_url,ativo&ativo=eq.true&order=ordem.asc,id.asc" \
             -o dados/categorias.tmp
 
-          curl --fail-with-body --silent --show-error \
+          curl --fail --silent --show-error \
             --retry 2 \
             --max-time 30 \
             -H "apikey: ${SUPABASE_KEY}" \
@@ -39,14 +39,66 @@ jobs:
 
           python3 - <<'PY'
           import json
+          import hashlib
+          import urllib.request
+          from urllib.parse import urlparse
           from datetime import datetime, timezone
           from pathlib import Path
 
           categorias = json.loads(Path("dados/categorias.tmp").read_text())
           produtos = json.loads(Path("dados/produtos.tmp").read_text())
 
-          if not isinstance(categorias, list) or not isinstance(produtos, list):
+          if not isinstance(categorias, list) or not categorias or not isinstance(produtos, list):
               raise ValueError("Resposta inesperada do Supabase")
+
+          pasta = Path("imagens/backup")
+          pasta.mkdir(parents=True, exist_ok=True)
+
+          base = "https://pwynwxegkxksojhhjbmr.supabase.co/storage/v1/object/public/imagens-cardapio/"
+
+          for item in categorias + produtos:
+              url = item.get("imagem_url")
+
+              if not url:
+                  continue
+
+              if not url.startswith("https://"):
+                  if url.startswith("imagens/"):
+                      continue
+                  url = base + url.lstrip("/")
+
+              if not url.startswith(base):
+                  continue
+
+              extensao = Path(urlparse(url).path).suffix.lower()
+
+              if extensao not in (".jpg", ".jpeg", ".png", ".webp", ".gif"):
+                  extensao = ".img"
+
+              nome = hashlib.sha256(url.encode()).hexdigest() + extensao
+              destino = pasta / nome
+
+              try:
+                  if not destino.exists():
+                      with urllib.request.urlopen(url, timeout=30) as resposta:
+                          if not resposta.headers.get_content_type().startswith("image/"):
+                              raise ValueError("Resposta nao e uma imagem")
+
+                          conteudo = resposta.read(5 * 1024 * 1024 + 1)
+
+                          if not conteudo or len(conteudo) > 5 * 1024 * 1024:
+                              raise ValueError("Tamanho de imagem invalido")
+
+                          destino.write_bytes(conteudo)
+
+                      print("Nova imagem:", nome)
+                  else:
+                      print("Imagem existente:", nome)
+
+                  item["imagem_url"] = destino.as_posix()
+
+              except Exception as erro:
+                  print("Falha ao copiar imagem:", erro)
 
           backup = {
               "atualizado_em": datetime.now(timezone.utc).isoformat(),
@@ -66,12 +118,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dados/cardapio-backup.json
+
+          git add dados/cardapio-backup.json imagens/backup
 
           if git diff --cached --quiet; then
             echo "Nenhuma alteracao."
           else
-            git commit -m "Atualizar backup do cardapio"
+            git commit -m "Atualizar backup do cardapio e imagens"
             git push
           fi
-
