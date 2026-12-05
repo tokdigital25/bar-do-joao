@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T21:06:10.047970+00:00",
+  "atualizado_em": "2026-12-05T20:48:25.616355+00:00",
   "categorias": [
     {
       "id": 1,
@@ -218,16 +218,6 @@
       "ordem": 1
     },
     {
-      "id": 102,
-      "categoria_id": 12,
-      "nome": "Burguer salada",
-      "descricao": "",
-      "preco": 32.9,
-      "imagem_url": "imagens/backup/f5e3b5b4dbb7300c6dd0e717d694f843093e9b451651a5123ed65b3f9d671f43.png",
-      "disponivel": true,
-      "ordem": 1
-    },
-    {
       "id": 6,
       "categoria_id": 2,
       "nome": "Brahma 600ml",
@@ -324,16 +314,6 @@
       "descricao": "Grand gâteau com calda de chocolate, morangos picados e leite condensado",
       "preco": 40.0,
       "imagem_url": "imagens/backup/c414c52d534a75a4b3f1740793d879975b4c478049ebbf4554a8696796e93707.jpg",
-      "disponivel": true,
-      "ordem": 2
-    },
-    {
-      "id": 104,
-      "categoria_id": 12,
-      "nome": "Burguer bacon",
-      "descricao": "Hambúrguer cara preta de 120g , queijo prato, bacon crocante e fatias e pão de brioche selado na manteiga",
-      "preco": 35.9,
-      "imagem_url": "imagens/backup/97b0a7ea6496c486e1996842e8ccbf7cfc3ce8a86d6f54afc83d1c0d938f3438.png",
       "disponivel": true,
       "ordem": 2
     },
@@ -438,16 +418,6 @@
       "ordem": 3
     },
     {
-      "id": 105,
-      "categoria_id": 12,
-      "nome": "Burguer Pork",
-      "descricao": "Hambúrguer cara preta de 120g, pulled pork, queijo prato e pão de brioche selado na manteiga.",
-      "preco": 41.9,
-      "imagem_url": "imagens/backup/9cd0d99a7afee1608d1a30f7a2505a65479c47df5e73a8fdee32238c84bafb90.png",
-      "disponivel": true,
-      "ordem": 3
-    },
-    {
       "id": 107,
       "categoria_id": 9,
       "nome": "Promesa blanc",
@@ -514,16 +484,6 @@
       "descricao": "Cerveja com sabor lemon (lata 350ml)",
       "preco": 5.0,
       "imagem_url": null,
-      "disponivel": true,
-      "ordem": 4
-    },
-    {
-      "id": 108,
-      "categoria_id": 12,
-      "nome": "Soco na costela",
-      "descricao": "Delicioso hambúrguer cara preta de 120g com quatro camadas de queijo prato um steak de costela com catupiry e gorgonzola, rúcula num pão de brioche selado na manteiga",
-      "preco": 48.9,
-      "imagem_url": "imagens/backup/477729d7035d7c4a1ef787c40dd5233ab3a91f6aced04c7ccb833477f3ce9e00.png",
       "disponivel": true,
       "ordem": 4
     },
