@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T23:42:45.250202+00:00",
+  "atualizado_em": "2026-12-10T03:29:38.350309+00:00",
   "categorias": [
     {
       "id": 1,
@@ -721,7 +721,7 @@
       "id": 77,
       "categoria_id": 10,
       "nome": "Batata pork",
-      "descricao": "Batata frita com pulled pork, suculento cupim lombro assado até desmanchar e molho barbecue",
+      "descricao": "Batata frita com pulled pork, suculento lombro suíno assado até desmanchar e molho barbecue",
       "preco": 50.9,
       "imagem_url": null,
       "disponivel": true,
