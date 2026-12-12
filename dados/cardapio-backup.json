@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T06:04:28.993000+00:00",
+  "atualizado_em": "2026-12-12T06:01:56.534925+00:00",
   "categorias": [
     {
       "id": 1,
@@ -98,12 +98,12 @@
       "ordem": 0
     },
     {
-      "id": 2,
-      "categoria_id": 2,
-      "nome": "Stella Gold 600ml",
+      "id": 1,
+      "categoria_id": 1,
+      "nome": "Chopp Berlin Pilsen 300ml",
       "descricao": "",
-      "preco": 19.0,
-      "imagem_url": null,
+      "preco": 11.0,
+      "imagem_url": "imagens/backup/232b07ec50582feee7f7febd0ba7deff0b1f0a3b779ebedcb12b1c0a97e6685f.jpg",
       "disponivel": true,
       "ordem": 1
     },
@@ -204,16 +204,6 @@
       "descricao": "Petit gâteau de chocolate com sorvete de creme, morango e calda de Nutella",
       "preco": 28.9,
       "imagem_url": null,
-      "disponivel": true,
-      "ordem": 1
-    },
-    {
-      "id": 100,
-      "categoria_id": 1,
-      "nome": "chopp Berlin 300ml",
-      "descricao": "Chopp Berlin 300ml , promoção de terça a sábado das 18:00 às 20:00 de 11,00 por 7,50",
-      "preco": 11.0,
-      "imagem_url": "imagens/backup/1830980c300c3cc64b0d6074dffd476cef0dbcf058ae58b406765c2426251dfe.png",
       "disponivel": true,
       "ordem": 1
     },
@@ -1036,16 +1026,6 @@
       "imagem_url": null,
       "disponivel": true,
       "ordem": 16
-    },
-    {
-      "id": 87,
-      "categoria_id": 10,
-      "nome": "Torresminho pipoca",
-      "descricao": "",
-      "preco": 34.9,
-      "imagem_url": null,
-      "disponivel": true,
-      "ordem": 17
     },
     {
       "id": 88,
