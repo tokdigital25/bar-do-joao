@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12T06:01:56.534925+00:00",
+  "atualizado_em": "2026-12-13T04:48:55.694670+00:00",
   "categorias": [
     {
       "id": 1,
@@ -104,6 +104,16 @@
       "descricao": "",
       "preco": 11.0,
       "imagem_url": "imagens/backup/232b07ec50582feee7f7febd0ba7deff0b1f0a3b779ebedcb12b1c0a97e6685f.jpg",
+      "disponivel": true,
+      "ordem": 1
+    },
+    {
+      "id": 2,
+      "categoria_id": 2,
+      "nome": "Stella Gold 600ml",
+      "descricao": "",
+      "preco": 19.0,
+      "imagem_url": null,
       "disponivel": true,
       "ordem": 1
     },
