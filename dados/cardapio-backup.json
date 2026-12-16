@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T06:03:45.132905+00:00",
+  "atualizado_em": "2026-12-16T21:19:37.709358+00:00",
   "categorias": [
     {
       "id": 1,
@@ -87,26 +87,6 @@
     }
   ],
   "produtos": [
-    {
-      "id": 101,
-      "categoria_id": 1,
-      "nome": "Chopp de Vinho",
-      "descricao": "",
-      "preco": 15.0,
-      "imagem_url": null,
-      "disponivel": true,
-      "ordem": 0
-    },
-    {
-      "id": 1,
-      "categoria_id": 1,
-      "nome": "Chopp Berlin Pilsen 300ml",
-      "descricao": "",
-      "preco": 11.0,
-      "imagem_url": "imagens/backup/232b07ec50582feee7f7febd0ba7deff0b1f0a3b779ebedcb12b1c0a97e6685f.jpg",
-      "disponivel": true,
-      "ordem": 1
-    },
     {
       "id": 2,
       "categoria_id": 2,
@@ -236,6 +216,16 @@
       "imagem_url": "imagens/backup/f5e3b5b4dbb7300c6dd0e717d694f843093e9b451651a5123ed65b3f9d671f43.png",
       "disponivel": true,
       "ordem": 1
+    },
+    {
+      "id": 1,
+      "categoria_id": 1,
+      "nome": "Chopp Berlin Pilsen 300ml",
+      "descricao": "",
+      "preco": 11.0,
+      "imagem_url": "imagens/backup/232b07ec50582feee7f7febd0ba7deff0b1f0a3b779ebedcb12b1c0a97e6685f.jpg",
+      "disponivel": true,
+      "ordem": 2
     },
     {
       "id": 6,
@@ -438,12 +428,12 @@
       "ordem": 3
     },
     {
-      "id": 103,
-      "categoria_id": 11,
-      "nome": "Pudim no copo",
+      "id": 101,
+      "categoria_id": 1,
+      "nome": "Chopp de Vinho",
       "descricao": "",
-      "preco": 16.5,
-      "imagem_url": "imagens/backup/af0df3ce33eb4d3a6c6dd25c1dc15e281a23c118008e8427f0f244b47366edc9.jpg",
+      "preco": 15.0,
+      "imagem_url": null,
       "disponivel": true,
       "ordem": 3
     },
