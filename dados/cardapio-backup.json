@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T10:15:23.296789+00:00",
+  "atualizado_em": "2026-12-16T06:03:45.132905+00:00",
   "categorias": [
     {
       "id": 1,
@@ -214,6 +214,16 @@
       "descricao": "Petit gâteau de chocolate com sorvete de creme, morango e calda de Nutella",
       "preco": 28.9,
       "imagem_url": null,
+      "disponivel": true,
+      "ordem": 1
+    },
+    {
+      "id": 100,
+      "categoria_id": 1,
+      "nome": "chopp Brahma 300ml",
+      "descricao": "",
+      "preco": 14.0,
+      "imagem_url": "imagens/backup/1919d0ed8df39c296c114020a7fbd59e2a10c6480dd37f33d5ae36c6657e6c67.jpg",
       "disponivel": true,
       "ordem": 1
     },
