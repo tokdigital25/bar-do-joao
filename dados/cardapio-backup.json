@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T18:00:02.517012+00:00",
+  "atualizado_em": "2026-12-18T17:48:16.942134+00:00",
   "categorias": [
     {
       "id": 1,
@@ -1006,6 +1006,16 @@
       "imagem_url": null,
       "disponivel": true,
       "ordem": 16
+    },
+    {
+      "id": 87,
+      "categoria_id": 10,
+      "nome": "Torresminho pipoca",
+      "descricao": "",
+      "preco": 34.9,
+      "imagem_url": null,
+      "disponivel": true,
+      "ordem": 17
     },
     {
       "id": 88,
