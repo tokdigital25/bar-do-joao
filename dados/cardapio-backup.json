@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T19:13:49.531658+00:00",
+  "atualizado_em": "2026-12-24T19:07:15.070685+00:00",
   "categorias": [
     {
       "id": 1,
@@ -446,16 +446,6 @@
       "imagem_url": "imagens/backup/7d222def976735609e4b3e5ecc112e0c6912ba5f703d1d1de13090204e8997ca.jpg",
       "disponivel": true,
       "ordem": 3
-    },
-    {
-      "id": 5,
-      "categoria_id": 2,
-      "nome": "Heineken 600ml",
-      "descricao": null,
-      "preco": 20.0,
-      "imagem_url": null,
-      "disponivel": true,
-      "ordem": 4
     },
     {
       "id": 12,
